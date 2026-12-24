@@ -59,7 +59,7 @@ function DocKhazna() {
   );
 }
 
-function TansIT() {
+function TransIT() {
   return (
     <>
       <path {...box} d="M50 12h44l16 16v62H50z" />
@@ -103,7 +103,7 @@ const art: Record<string, () => React.JSX.Element> = {
   Smartfind,
   CycleStock,
   DocKhazna,
-  TansIT,
+  TransIT,
   "AWS Education": AwsEducation,
 };
 

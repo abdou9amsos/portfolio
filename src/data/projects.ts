@@ -39,7 +39,7 @@ export const projects: Project[] = [
   },
   {
     number: "04",
-    name: "TansIT",
+    name: "TransIT",
     category: "Transit Platform",
     description:
       "A platform for transitaires to collect client documents, track dossiers, and verify file format, size, and data consistency.",
